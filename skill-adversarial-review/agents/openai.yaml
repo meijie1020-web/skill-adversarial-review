@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Adversarial Review"
+  short_description: "Adversarially review Skill completeness and failure modes"
+  default_prompt: "Use $skill-adversarial-review to audit this Skill, challenge its boundaries, and produce a prioritized remediation plan."
